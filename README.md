@@ -9,7 +9,13 @@
 ![License](https://img.shields.io/badge/License-MIT-green)
 
 ---
+🚀 Live Demo
 
+Experience the application live:
+
+🔗 Live Website: https://distress-toolkit.onrender.com
+
+---
 ## 📖 Overview
 
 Distress Toolkit is a comprehensive AI-powered mental wellness platform designed to help users manage stress, anxiety, emotional challenges, and daily mental well-being through interactive self-care tools.
