@@ -1,365 +1,495 @@
-# Distress Toolkit - Mental Wellness & Emotional Support Platform
+# 🧠 Distress Toolkit
 
-A comprehensive, modern web application designed to help users manage stress, anxiety, and emotional well-being through various interactive tools and features.
+### AI-Powered Mental Wellness & Emotional Support Platform
 
-![Version](https://img.shields.io/badge/version-1.0.0-blue)
-![React](https://img.shields.io/badge/React-19.2.6-blue)
-![TypeScript](https://img.shields.io/badge/TypeScript-5.9.3-blue)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-4.1.17-blue)
+![React](https://img.shields.io/badge/React-19-blue)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.9-blue)
+![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-4-blue)
+![Vite](https://img.shields.io/badge/Vite-7-purple)
+![License](https://img.shields.io/badge/License-MIT-green)
 
-## 🌟 Features
+---
 
-### ✨ New Enhanced Features
+## 📖 Overview
 
-#### 🎵 Soothing Music & Soundscapes
-- **Nature Sounds**: Gentle rain, ocean waves, forest ambience
-- **Calming Music**: Piano, ambient music, binaural beats
-- **Focus Sounds**: Specially curated for concentration
-- **Direct YouTube Links**: Real meditation and relaxation videos
-- **Category Filtering**: Easy navigation by type
-- **Benefits Information**: Learn about sound therapy
+Distress Toolkit is a comprehensive AI-powered mental wellness platform designed to help users manage stress, anxiety, emotional challenges, and daily mental well-being through interactive self-care tools.
 
-#### ✨ Daily Affirmations & Motivation
-- **30+ Positive Affirmations**: Carefully curated statements
-- **Affirmation of the Day**: Changes daily based on calendar
-- **Random Generator**: Get new affirmations anytime
-- **Save Favorites**: Build your personal collection
-- **Copy & Share**: Spread positivity to others
-- **Usage Guide**: Learn how to maximize benefits
-- **Browse All**: Explore complete affirmation library
+The application combines modern web technologies with Artificial Intelligence to provide users with personalized emotional support, wellness tracking, guided meditation, mood analysis, journaling, affirmations, and stress-relief activities.
 
-#### 🎲 Fun & Interactive Stress-Busting Activities
-- **12 Unique Activities**: From creative to physical exercises
-- **Step-by-Step Guidance**: Interactive instructions
-- **Progress Tracking**: Monitor completed activities
-- **Category Filters**: Creative, Physical, Mental, Fun, Reflection
-- **Timer Estimates**: Know how long each activity takes
-- **Difficulty Levels**: Easy, Medium, Advanced options
-- **Completion Badges**: Visual progress indicators
+The primary goal of this project is to make mental wellness resources more accessible, engaging, and personalized through technology.
 
-Activities include:
-- 🎨 Color Therapy & Doodle Therapy
-- 🙏 Gratitude Challenge
-- 💪 Progressive Muscle Relaxation
-- 🚶 Mindful Walking
-- 🏝️ Peaceful Place Visualization
-- 😄 Laughter Exercise
-- 🔢 5-4-3-2-1 Grounding Technique
-- 💃 Dance Break
-- ✨ Positive Affirmation Repetition
-- 🧘 Quick Stretch Session
-- 🫧 Virtual Bubble Wrap
+---
 
-#### 🧘 Enhanced Meditation with Direct Links
-- **Real Meditation Videos**: Direct YouTube links to guided sessions
-- **Video Thumbnails**: Visual previews of each session
-- **External Links**: One-click access to full videos
-- **Session Tracking**: Log meditation time separately
-- **Multiple Options**: 2+ videos per category
+# 🎯 Problem Statement
 
-### Core Functionality
+Mental health challenges such as stress, anxiety, emotional burnout, and lack of self-awareness affect millions of people worldwide.
 
-#### 🔐 User Authentication
-- Secure login and signup system
-- JWT-based authentication (demo mode)
-- User profile management
-- Role-based access (user/admin)
+Many individuals struggle to:
 
-#### 📊 Dashboard
-- Real-time wellness metrics and statistics
-- Interactive charts showing mood trends
-- Stress and energy level visualization
-- Activity distribution analytics
-- Progress tracking with streak counter
-- Motivational quotes
+* Monitor their emotional health regularly
+* Identify stress patterns
+* Practice mindfulness consistently
+* Access wellness resources easily
+* Receive personalized emotional support
 
-#### 😊 Mood Tracker
-- Daily mood logging with 5 emotional states
-- Energy, stress, and anxiety level tracking (1-10 scale)
-- AI-powered sentiment analysis on notes
-- Mood trend analysis (improving/declining/stable)
-- Personalized recommendations based on mood patterns
-- Recent entries history with sentiment indicators
+Distress Toolkit addresses these challenges by providing a centralized platform containing AI-powered assistance, self-care tools, emotional tracking, and guided wellness activities.
 
-#### 📝 Journal
-- Private journaling with rich text support
-- AI sentiment analysis on journal entries
-- Search and filter functionality
-- Edit and delete capabilities
-- Automatic sentiment tagging (positive/neutral/negative)
-- Personalized insights based on emotional tone
+---
 
-#### 🌬️ Breathing Exercises
-- 4 guided breathing techniques:
-  - Box Breathing (4-4-4-4)
-  - 4-7-8 Breathing
-  - Deep Belly Breathing
-  - Coherent Breathing
-- Real-time visual breathing guide with animated circle
-- Progress tracking (cycles, duration)
-- Difficulty levels (beginner, intermediate, advanced)
-- Session completion tracking
+# ✨ Key Features
 
-#### 🧘 Meditation
-- 6 curated meditation sessions
-- Categories: Stress, Anxiety, Sleep, Focus, General
-- Duration ranging from 10-20 minutes
-- Session completion tracking
-- Benefits information
-- Total meditation time tracking
+## 🤖 AI Wellness Assistant
 
-#### 📋 Stress Assessment
-- 10-question validated stress assessment
-- Perceived Stress Scale (PSS) based
-- Instant results with stress level categorization:
-  - Low (0-13)
-  - Moderate (14-26)
-  - High (27-39)
-  - Severe (40+)
-- Personalized recommendations based on results
-- Assessment history tracking
+An intelligent AI-powered assistant that helps users:
 
-#### 🆘 Emergency Contacts
-- Curated list of crisis helplines
-- 24/7 hotlines and support resources
-- Crisis intervention guidelines
-- Self-care tips while waiting for support
-- International resources
+* Discuss emotional concerns
+* Receive wellness recommendations
+* Practice self-reflection
+* Get motivational support
+* Learn stress-management techniques
+* Access personalized guidance
 
-#### 📚 Resources
-- Curated mental health resources
-- Multiple formats: Articles, Videos, Apps, Books, Websites
-- Categorized by topic (anxiety, meditation, therapy, etc.)
-- Featured resources section
-- External links to trusted sources
+### Supported AI Models
 
-#### 👤 Profile
-- User statistics overview
-- Recent activity feed
-- Wellness journey tracking
-- Account information
-- Achievement badges
+* Claude 3.5 Sonnet
+* GPT-4 Turbo
+* GPT-3.5 Turbo
+* Gemini Pro
+* Llama 3
+* Claude Haiku
 
-#### ⚙️ Settings
-- Dark/Light mode toggle
-- Notification preferences
-- Privacy & security settings
-- Data export functionality
-- Account management
-- Clear data option
+Powered through OpenRouter API integration.
 
-## 🎨 Design Features
+---
 
-### User Interface
-- **Modern & Intuitive**: Clean, professional design with smooth animations
-- **Responsive**: Fully mobile-friendly and adaptive to all screen sizes
-- **Accessible**: WCAG compliant with proper ARIA labels and keyboard navigation
-- **Dark Mode**: Full dark mode support with automatic theme detection
-- **Gradient Accents**: Beautiful purple-to-pink gradients throughout
-- **Calming Colors**: Carefully chosen color palette for mental wellness
+## 😊 Mood Tracking System
 
-### User Experience
-- **Smooth Transitions**: Fluid animations and transitions
-- **Real-time Feedback**: Instant visual feedback for all interactions
-- **Progress Indicators**: Clear progress tracking for all activities
-- **Empty States**: Helpful guidance when no data is available
-- **Error Handling**: User-friendly error messages and validation
+Users can track their emotional state daily.
 
-## 🛠️ Tech Stack
+### Features
 
-### Frontend
-- **React 19.2.6**: Latest React with hooks and modern features
-- **TypeScript 5.9.3**: Type-safe development
-- **Tailwind CSS 4.1.17**: Utility-first styling with custom design system
-- **Vite 7.3.2**: Lightning-fast build tool and dev server
+* Daily mood check-ins
+* Emotional state selection
+* Stress level monitoring
+* Anxiety level tracking
+* Energy level tracking
+* Notes and reflections
+* Historical mood analysis
 
-### Libraries
-- **Recharts**: Beautiful, responsive charts and data visualization
-- **Lucide React**: Modern icon library with 1000+ icons
-- **date-fns**: Modern date utility library
-- **Headless UI**: Unstyled, accessible UI components
+### Mood Categories
 
-### Data Management
-- **Local Storage**: Client-side data persistence
-- **Context API**: State management for auth and theme
-- **Custom Hooks**: Reusable logic extraction
+* Excellent
+* Good
+* Okay
+* Bad
+* Terrible
 
-## 🚀 Getting Started
+### Benefits
 
-### Prerequisites
-- Node.js 18+ 
-- npm or yarn
+* Understand emotional patterns
+* Detect stress triggers
+* Monitor emotional improvements
+* Build self-awareness
 
-### Installation
+---
 
-1. Clone the repository:
+## 📝 Smart Journal
+
+A secure digital journal designed for emotional expression.
+
+### Features
+
+* Create journal entries
+* Edit and delete entries
+* Search journal history
+* Emotional sentiment analysis
+* Automatic mood categorization
+* Reflection tracking
+
+### AI Analysis
+
+The journal uses sentiment analysis to classify entries as:
+
+* Positive
+* Neutral
+* Negative
+
+Helping users understand emotional trends over time.
+
+---
+
+## 🌬️ Guided Breathing Exercises
+
+Interactive breathing techniques for stress reduction and relaxation.
+
+### Included Exercises
+
+### Box Breathing (4-4-4-4)
+
+* Inhale: 4 seconds
+* Hold: 4 seconds
+* Exhale: 4 seconds
+* Hold: 4 seconds
+
+### 4-7-8 Breathing
+
+* Inhale: 4 seconds
+* Hold: 7 seconds
+* Exhale: 8 seconds
+
+### Deep Belly Breathing
+
+Focuses on diaphragmatic breathing.
+
+### Coherent Breathing
+
+Maintains a steady breathing rhythm for emotional regulation.
+
+### Features
+
+* Animated breathing guide
+* Real-time visual indicators
+* Session progress tracking
+* Duration monitoring
+
+---
+
+## 🧘 Meditation Center
+
+Guided meditation sessions designed to improve mental well-being.
+
+### Categories
+
+* Stress Relief
+* Anxiety Reduction
+* Better Sleep
+* Focus Enhancement
+* Mindfulness Practice
+* General Wellness
+
+### Features
+
+* Session tracking
+* Meditation history
+* Duration monitoring
+* Direct YouTube integration
+* Guided instructions
+
+---
+
+## 🎵 Relaxing Soundscapes
+
+A collection of calming audio experiences.
+
+### Categories
+
+#### Nature Sounds
+
+* Rain
+* Ocean Waves
+* Forest Ambience
+* Water Streams
+
+#### Relaxation Music
+
+* Piano Music
+* Ambient Sounds
+* Meditation Music
+
+#### Focus Audio
+
+* White Noise
+* Study Music
+* Concentration Sounds
+
+---
+
+## ✨ Daily Affirmations
+
+Positive affirmations designed to improve mindset and confidence.
+
+### Features
+
+* Daily affirmation generator
+* Save favorites
+* Copy affirmations
+* Share positivity
+* Motivation reminders
+
+### Examples
+
+* "I am capable of overcoming challenges."
+* "I choose peace over worry."
+* "Every day I am growing stronger."
+
+---
+
+## 🎲 Stress Relief Activities
+
+Interactive activities designed to reduce stress and improve emotional balance.
+
+### Included Activities
+
+* Gratitude Challenge
+* Mindful Walking
+* Doodle Therapy
+* Color Therapy
+* Grounding Exercise
+* Dance Break
+* Progressive Muscle Relaxation
+* Visualization Exercise
+* Stretch Session
+* Bubble Wrap Activity
+
+### Features
+
+* Step-by-step instructions
+* Completion tracking
+* Difficulty levels
+* Estimated duration
+
+---
+
+## 📊 Wellness Dashboard
+
+A personalized dashboard displaying mental wellness insights.
+
+### Analytics
+
+* Mood trends
+* Stress patterns
+* Activity completion statistics
+* Meditation history
+* Wellness streaks
+* Emotional progress reports
+
+### Visualizations
+
+* Charts
+* Graphs
+* Progress indicators
+* Wellness summaries
+
+---
+
+## 📚 Mental Health Resources
+
+Curated educational resources including:
+
+* Articles
+* Videos
+* Books
+* Websites
+* Mobile Apps
+* Professional Resources
+
+Topics include:
+
+* Anxiety Management
+* Depression Awareness
+* Meditation
+* Mindfulness
+* Stress Reduction
+* Emotional Wellness
+
+---
+
+## 🆘 Emergency Support
+
+Emergency resources available for users needing immediate help.
+
+### Includes
+
+* Crisis Hotlines
+* Emergency Contacts
+* Support Organizations
+* Self-Care Guidance
+* Immediate Assistance Resources
+
+---
+
+# 🎨 User Interface Features
+
+## Modern Design
+
+* Beautiful UI/UX
+* Responsive layout
+* Mobile-first design
+* Professional dashboard
+
+## Accessibility
+
+* Keyboard navigation
+* Screen-reader support
+* ARIA labels
+* WCAG-friendly practices
+
+## Themes
+
+* Dark Mode
+* Light Mode
+* Dynamic theme switching
+
+---
+
+# 🛠️ Technology Stack
+
+## Frontend
+
+* React 19
+* TypeScript
+* Tailwind CSS
+* Vite
+
+## Libraries
+
+* Recharts
+* Lucide React
+* date-fns
+* OpenRouter SDK
+
+## State Management
+
+* React Context API
+* Local Storage
+
+---
+
+# 📂 Project Structure
+
+```text
+distress-toolkit/
+│
+├── public/
+├── src/
+│   ├── components/
+│   ├── contexts/
+│   ├── data/
+│   ├── utils/
+│   ├── types/
+│   └── App.tsx
+│
+├── .env
+├── package.json
+├── vite.config.ts
+└── README.md
+```
+
+---
+
+# 🚀 Installation Guide
+
+### Clone Repository
+
 ```bash
-git clone <repository-url>
+git clone https://github.com/yourusername/distress-toolkit.git
+```
+
+### Navigate Into Project
+
+```bash
 cd distress-toolkit
 ```
 
-2. Install dependencies:
+### Install Dependencies
+
 ```bash
 npm install
 ```
 
-3. Start the development server:
+### Configure Environment Variables
+
+Create a `.env` file:
+
+```env
+VITE_OPENROUTER_API_KEY=your_api_key_here
+```
+
+### Run Development Server
+
 ```bash
 npm run dev
 ```
 
-4. Open your browser and navigate to:
-```
+Open:
+
+```text
 http://localhost:5173
 ```
 
-### Build for Production
+---
+
+# 📦 Production Build
 
 ```bash
 npm run build
 ```
 
-The optimized build will be in the `dist` folder.
+Preview Production Build:
 
-## 📱 Usage
-
-### First Time Users
-
-1. **Sign Up**: Create an account with any email and password (demo mode)
-2. **Dashboard**: Explore your wellness dashboard
-3. **Log Your Mood**: Start tracking your daily emotional state
-4. **Try Breathing**: Practice a guided breathing exercise
-5. **Explore Resources**: Browse curated mental health resources
-
-### Regular Users
-
-1. **Daily Check-ins**: Log your mood and journal thoughts
-2. **Practice Mindfulness**: Use breathing exercises and meditation
-3. **Track Progress**: Monitor trends and celebrate achievements
-4. **Seek Support**: Access emergency contacts if needed
-5. **Learn**: Read articles and resources to improve mental wellness
-
-## 🔒 Privacy & Security
-
-- **Local Data Storage**: All data is stored locally in your browser
-- **No Server Required**: Everything runs client-side
-- **Data Export**: Export your data anytime
-- **Privacy First**: No tracking or analytics by default
-- **Secure**: No sensitive data leaves your device
-
-## 🧪 AI-Powered Features
-
-### Sentiment Analysis
-The application includes a simple keyword-based sentiment analysis system that:
-- Analyzes journal entries and mood notes
-- Classifies text as positive, neutral, or negative
-- Provides personalized recommendations based on sentiment
-- Tracks emotional trends over time
-
-**Note**: For production, integrate with advanced APIs like:
-- OpenAI GPT for deeper analysis
-- Google Cloud Natural Language API
-- Hugging Face Transformers
-- IBM Watson Natural Language Understanding
-
-## 📊 Data Structure
-
-### Mood Entry
-```typescript
-{
-  id: string;
-  userId: string;
-  mood: 'excellent' | 'good' | 'okay' | 'bad' | 'terrible';
-  energy: number; // 1-10
-  stress: number; // 1-10
-  anxiety: number; // 1-10
-  notes?: string;
-  sentiment?: 'positive' | 'neutral' | 'negative';
-  timestamp: Date;
-}
+```bash
+npm run preview
 ```
-
-### Journal Entry
-```typescript
-{
-  id: string;
-  userId: string;
-  title: string;
-  content: string;
-  sentiment?: 'positive' | 'neutral' | 'negative';
-  timestamp: Date;
-  tags?: string[];
-}
-```
-
-## 🎓 For College Projects
-
-This application is perfect for college major projects in:
-- Web Development
-- Human-Computer Interaction
-- Mental Health Technology
-- AI/ML Applications
-- Full-Stack Development
-
-### Suggested Enhancements
-1. **Backend Integration**: Add Node.js/Express backend with MongoDB
-2. **Advanced AI**: Integrate OpenAI for better sentiment analysis
-3. **Social Features**: Add peer support groups
-4. **Mobile App**: Create React Native version
-5. **Gamification**: Add achievements and challenges
-6. **Professional Support**: Integrate therapist booking
-7. **Data Insights**: Advanced analytics dashboard
-8. **Multi-language**: i18n support
-9. **Voice Journal**: Speech-to-text integration
-10. **Wearable Integration**: Connect with fitness trackers
-
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-## 📄 License
-
-This project is open source and available under the MIT License.
-
-## 🙏 Acknowledgments
-
-- Mental health resources from NIMH, SAMHSA, and Crisis Text Line
-- Breathing techniques from evidence-based practices
-- Meditation guidance from mindfulness research
-- Icons from Lucide React
-- Charts from Recharts library
-
-## 📞 Support
-
-For support or questions:
-- Open an issue on GitHub
-- Contact the development team
-- Check the documentation
-
-## ⚠️ Disclaimer
-
-This application is designed to support mental wellness but is not a substitute for professional mental health care. If you're experiencing a mental health crisis, please contact emergency services or a mental health professional immediately.
-
-**Emergency Resources:**
-- National Suicide Prevention Lifeline: 988
-- Crisis Text Line: Text HOME to 741741
-- Emergency Services: 911
-
-## 🗺️ Roadmap
-
-- [ ] Backend API integration
-- [ ] Real-time notifications
-- [ ] Social features and community
-- [ ] Mobile app (React Native)
-- [ ] Professional therapist directory
-- [ ] Advanced AI recommendations
-- [ ] Group meditation sessions
-- [ ] Habit tracking
-- [ ] Sleep tracking integration
-- [ ] Customizable reminders
 
 ---
 
-**Built with ❤️ for mental wellness**
+# 🔒 Security
 
-Version 1.0.0 | Last Updated: 2026
+* API keys stored in environment variables
+* Sensitive data excluded from Git
+* Local browser storage
+* Privacy-first design
+
+---
+
+# 🔮 Future Enhancements
+
+* Backend Integration
+* MongoDB Database
+* User Authentication API
+* Advanced AI Recommendations
+* Voice Journaling
+* Mobile Application
+* Therapist Booking System
+* Community Support Groups
+* Habit Tracking
+* Sleep Monitoring
+
+---
+
+# 🎓 Academic Value
+
+This project is suitable for:
+
+* Final Year Projects
+* Major Projects
+* Web Development Projects
+* AI-Based Applications
+* Human-Computer Interaction Projects
+* Mental Health Technology Research
+
+---
+
+# 👨‍💻 Developer
+
+**Ritesh Deshmukh**
+
+Passionate Full Stack Developer focused on building impactful technology solutions that improve people's lives.
+
+---
+
+# 📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+# ⚠️ Disclaimer
+
+This application is intended for wellness support purposes only and is not a replacement for professional medical, psychiatric, or psychological treatment.
+
+If you are experiencing a mental health emergency, contact emergency services or a licensed mental health professional immediately.
+
+---
+
+## ❤️ Built with Care for Better Mental Wellness
